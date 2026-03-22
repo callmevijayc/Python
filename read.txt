@@ -1,0 +1,16 @@
+Environment create options
+Option 1
+    python -m venv <envNmae>
+    source <envName>/bin/activate
+    deactivate
+
+
+Option 2:
+    pip install virtualenv
+    virtualenv -p python3 <virtual-env>
+    source <virtual-env>/bin/activate
+    deactivate
+
+Option 3
+    anaconda install first
+    
